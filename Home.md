@@ -1,6 +1,6 @@
 Welcome to the -ESP32Fmsynth- wiki!
 <h1>Polyphonic Fm synthesizer with ESP32</h1>
-<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg" />
+<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="400px"/>
 <ul>
 <li>6 operators</li>
 <li>16 wavesample: sinus, square,triangle, saw tooth</li>
@@ -18,7 +18,7 @@ Welcome to the -ESP32Fmsynth- wiki!
 
 
 <h1>Hardware component:</h1>
-<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="200px" />
+<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="400px" />
 <ul>
 <li>
 <h1>NodeMCU-ESP-32S</h1>
