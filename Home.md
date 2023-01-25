@@ -22,8 +22,8 @@
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="450px" /></a>
 <ul>
 <li>
-<h1>NodeMCU-ESP-32S</h1>
-<h2>NodeMCU ESP-32S dual core WIFI module, microUSB:</h2>
+<h2>NodeMCU-ESP-32S</h2>
+<h3>NodeMCU ESP-32S dual core WIFI module, microUSB:</h3>
 <p>NodeMCU-ESP-32S / NodeMCU ESP-32S dual core WIFI module, microUSB
 ESP-WROOM-32 module with Espressif ESP32 dual core processor with 802.11 b/g/n WiFi and Bluetooth 4.0 LE
 2x19 pin GPIOs, Analog inputs (ADC), UART, I2C, VP/VN
@@ -35,8 +35,8 @@ Dimensions: 49.5 x 26 mm
  <p><a href="https://www.hestore.hu/prod_getfile.php?id=15186">https://www.hestore.hu/prod_getfile.php?id=15186</a></p>
 </li>
 <li>  
-<h1>GY-PCM5102</h1>
-<h2>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:</h2>
+<h2>GY-PCM5102</h2>
+<h3>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:</h3>
 <p>Features:</p>
 <ul>
 <li>1. The DAC module provides a super affordable high-quality DAC for the Raspberry Pi.</li>
@@ -57,31 +57,32 @@ Applications Require 2VRMS audio output.
 <p><a href="https://www.hestore.hu/prod_getfile.php?id=14183">https://www.hestore.hu/prod_getfile.php?id=15186</a></p>
  </li>
  <li>
-<h1> 6N137</h1>
-<h2>Optocoupler, 1 channel, logic, THT</h2>
+<h2> 6N137</h2>
+<h3>Optocoupler, 1 channel, logic, THT</h3>
 <p><a href=" https://www.hestore.hu/prod_10000382.html">https://www.hestore.hu/prod_10000382.html</a></p>
 <p><a href=" https://www.hestore.hu/prod_getfile.php?id=4389">https://www.hestore.hu/prod_getfile.php?id=4389</a></p>
 </li>
 <li>
-<h1>220 R</h1> 5% Resistor carbon film 0.25W X 2 </p>
+<h2>220 R</h1> 5% Resistor carbon film 0.25W X 2 </h2>
 <a href="https://www.hestore.hu/prod_10036627.html">https://www.hestore.hu/prod_10036627.html</a></p></li>
 <li>
-<h1>10K R</h1> 5% Resistor carbon film 0.25W X 2 </p>
+<h3>10K R</h1> 5% Resistor carbon film 0.25W X 2 </h3>
 <a href="https://www.hestore.hu/prod_10025878.html">https://www.hestore.hu/prod_10025878.html</a></p></li>
 <li>
-<h1>1N4148</h1> Diode, switching, 75V, 0.2A, single diode, DO35 X2 </p>
+<h2>1N4148</h1> Diode, switching, 75V, 0.2A, single diode, DO35 X2 </h2>
 <a href="https://www.hestore.hu/prod_10023064.html">https://www.hestore.hu/prod_10023064.html</a></p></li>
 <li><h1>RC-40-10/FF Cable</h1><p>Ribbon cable with connector, 10cm, 40p, female-female</p>
 <p><a href="https://www.hestore.hu/prod_10036627.html">https://www.hestore.hu/prod_10036627.html</a></p>
 </li>
-<li><h1>KC-1602-GB</h1><p> LCD display, 16x2, Green-Yellow </p></p>
+<li>
+<h2>KC-1602-GB</h1><p> LCD display, 16x2, Green-Yellow </h2>
 <p><a href="https://www.hestore.hu/prod_10036401.html">https://www.hestore.hu/prod_10036401.html</a></p></li>
 <li>
-<p><h1>LCD-I2C-IF</h1> I2C/IIC interface adapter module for LCD </p></p>
+<h2>LCD-I2C-IF</h1> I2C/IIC interface adapter module for LCD </h2>
 <p><a href="https://www.hestore.hu/prod_10035516.html">https://www.hestore.hu/prod_10035516.html</a></p>
 </li>
 <li>
-<h1>DIN-5P-180</h1>
+<h2>DIN-5P-180</h2>
 <p>5 pólusú tuchel aljzat, 180°</p>
 <p><a href="https://www.hestore.hu/prod_10043421.html?lang=en">https://www.hestore.hu/prod_10043421.html?lang=en</a></p>
 
