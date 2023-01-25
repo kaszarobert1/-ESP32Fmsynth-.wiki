@@ -1,4 +1,6 @@
 Welcome to the -ESP32Fmsynth- wiki!
+
+<h1>Hardware component:</h1>
 <ul>
 <li>
 <h1>NodeMCU-ESP-32S</h1>
