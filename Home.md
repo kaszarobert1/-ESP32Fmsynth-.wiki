@@ -89,6 +89,6 @@ Applications Require 2VRMS audio output.
 </ul>
 <h1>PC Software</h1>
 <p>
-<a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pictures1.png"/></a>
+<a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png"/></a>
 
 </p>
