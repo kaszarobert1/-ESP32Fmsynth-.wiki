@@ -13,8 +13,10 @@
 <li>2 LFO</li>
 <li>Reverb engine</li>
 <li>2 parametric EQ</li>
+<li>Limiter-Distorzion</li>
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display</li>
+<li>PC Editor Software</li>
 <li>(Sound Memory)</li>
 <li>(Bugs)</li>
 </ul>
