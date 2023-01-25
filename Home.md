@@ -15,7 +15,8 @@
 <li>2 parametric EQ</li>
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display</li>
-<li>Bugs</li>
+<li>(Sound Memory)</li>
+<li>(Bugs)</li>
 </ul>
 
 
