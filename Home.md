@@ -18,6 +18,7 @@ Welcome to the -ESP32Fmsynth- wiki!
 
 
 <h1>Hardware component:</h1>
+<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="200px" />
 <ul>
 <li>
 <h1>NodeMCU-ESP-32S</h1>
