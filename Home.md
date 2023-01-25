@@ -1,4 +1,18 @@
 Welcome to the -ESP32Fmsynth- wiki!
+<h1>Polyphonic Fm synthesizer with ESP32</h1>
+<ul>
+<li>6 operators</li>
+<li>16 wavesample: sinus, square,triangle, saw tooth</li>
+<li>Each operator has its own envelope. Their parameters are AR, AL, D1L, D1R, D2L, D2R, RL, RR as usual from Yamaha DX instruments.</li>
+<li>The sampling frequency is 48000Hz.</li>
+<li>Signal on 16 bits or more</li>
+<li>The device is polyphonic up to 6 tones</li>
+<li>2 LFO</li>
+<li>Reverb engine</li>
+<li>2 parametric EQ</li>
+<li><li>
+</ul>
+
 
 <h1>Hardware component:</h1>
 <ul>
