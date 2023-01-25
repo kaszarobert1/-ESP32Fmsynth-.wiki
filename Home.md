@@ -87,8 +87,9 @@ Applications Require 2VRMS audio output.
 <p><a href="https://www.hestore.hu/prod_10043421.html?lang=en">https://www.hestore.hu/prod_10043421.html?lang=en</a></p>
 </li>
 </ul>
-<h1>PC Software</h1>
+<h1>PC Software:</h1>
 <p>
 <a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png" width="500px"/></a>
 </p>
+<h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/lyuesp32.mp3">Sound Sample 1</a></p>
