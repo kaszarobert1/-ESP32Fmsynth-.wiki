@@ -85,6 +85,10 @@ Applications Require 2VRMS audio output.
 <h2>DIN-5P-180</h2>
 <p>5 pólusú tuchel aljzat, 180°</p>
 <p><a href="https://www.hestore.hu/prod_10043421.html?lang=en">https://www.hestore.hu/prod_10043421.html?lang=en</a></p>
-
 </li>
 </ul>
+<h1>PC Software</h1>
+<p>
+<a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pictures1.png"/></a>
+
+</p>
