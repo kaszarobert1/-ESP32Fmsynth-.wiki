@@ -19,7 +19,7 @@
 <li>PC Editor Software</li>
 <li>(Sound Memory)</li>
 <li>(Bugs)</li>
-<li>If we are bored, we can listen to internet radio on it.</li>
+<li>(If we are bored, we can listen to internet radio on it.)</li>
 </ul>
 
 
