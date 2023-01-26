@@ -29,10 +29,10 @@
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/sample2esp32.mp3">Sound Sample 2</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/sample3esp32.mp3">Sound Sample 3</a></p>
 
-<h1>PICTURES</h1>
+<h1>Pictures</h1>
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="300px" /></a>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="300px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg" width="300px" /></a>
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="300px" /></a>
 
