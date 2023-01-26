@@ -10,7 +10,7 @@
 <li>The sampling frequency is 48000Hz.</li>
 <li>Signal on 16 bits or more</li>
 <li>The device is polyphonic up to 6 tones</li>
-<li>2 LFO</li>
+<li>2 LFO controlled opvolume, pich and EQ</li>
 <li>Reverb engine</li>
 <li>2 parametric EQ</li>
 <li>Limiter-Distorzion</li>
