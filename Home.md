@@ -32,7 +32,7 @@
 <h1>Pictures</h1>
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="300px" /></a>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer4.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg" width="300px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer4.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer4.jpg" width="300px" /></a>
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="300px" /></a>
 
