@@ -23,7 +23,7 @@
 </ul>
 <h1>SCHEMATIC DIAGRAM</h1>
 
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="565px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="700px" /></a>
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample1.mp3">Sound Sample 1</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample2.mp3">Sound Sample 2</a></p>
