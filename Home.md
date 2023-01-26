@@ -1,6 +1,6 @@
 <h3>Welcome to the -ESP32Fmsynth- wiki!</h3>
 <h1>Polyphonic Fm synthesizer with ESP32</h1>
-<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="570px"/>
+<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="565px"/>
 <h2>Abilities:</h2>
 <ul>
 <li>6 operators</li>
@@ -24,7 +24,7 @@
 
 
 <h1>Hardware component:</h1>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="500px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="565px" /></a>
 <ul>
 <li>
 <h2>NodeMCU-ESP-32S</h2>
@@ -94,7 +94,7 @@ Applications Require 2VRMS audio output.
 </ul>
 <h1>PC Software:</h1>
 <p>
-<a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png" width="500px"/></a>
+<a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png" width="565px"/></a>
 </p>
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/lyuesp32.mp3">Sound Sample 1</a></p>
