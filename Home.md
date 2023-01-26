@@ -24,6 +24,9 @@
 <h1>SCHEMATIC DIAGRAM</h1>
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="565px" /></a>
+<h1>Sound sampes:</h1>
+<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/lyuesp32.mp3">Sound Sample 1</a></p>
+
 <h1>Hardware component:</h1>
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png" width="565px" /></a>
 <ul>
@@ -97,5 +100,3 @@ Applications Require 2VRMS audio output.
 <p>
 <a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png" width="565px"/></a>
 </p>
-<h1>Sound sampes:</h1>
-<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/lyuesp32.mp3">Sound Sample 1</a></p>
