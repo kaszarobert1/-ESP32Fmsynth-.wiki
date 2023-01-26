@@ -25,7 +25,7 @@
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="565px" /></a>
 <h1>Hardware component:</h1>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="565px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png" width="565px" /></a>
 <ul>
 <li>
 <h2>NodeMCU-ESP-32S</h2>
