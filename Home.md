@@ -21,8 +21,9 @@
 <li>(Bugs)</li>
 <li>(If we are bored, we can listen to internet radio on it.)</li>
 </ul>
+<h1>SCHEMATIC DIAGRAM</h1>
 
-
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="565px" /></a>
 <h1>Hardware component:</h1>
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component.png" width="565px" /></a>
 <ul>
