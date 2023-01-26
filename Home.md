@@ -26,6 +26,8 @@
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="565px" /></a>
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/lyuesp32.mp3">Sound Sample 1</a></p>
+<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/sample2esp32.mp3">Sound Sample 2</a></p>
+<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/sample3esp32.mp3">Sound Sample 3</a></p>
 
 <h1>Hardware component:</h1>
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png" width="565px" /></a>
