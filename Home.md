@@ -81,7 +81,7 @@ Applications Require 2VRMS audio output.
  </li>
  <li>
 <h2> 6N137</h2>
-<p>Optocoupler, 1 channel, logic, THT</p>
+<p><b>Optocoupler, 1 channel, logic, THT</b></p>
 <p><a href=" https://www.hestore.hu/prod_10000382.html">https://www.hestore.hu/prod_10000382.html</a></p>
 <p><a href=" https://www.hestore.hu/prod_getfile.php?id=4389">https://www.hestore.hu/prod_getfile.php?id=4389</a></p>
 </li>
