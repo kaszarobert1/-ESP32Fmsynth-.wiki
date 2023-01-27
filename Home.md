@@ -59,7 +59,7 @@ Dimensions: 49.5 x 26 mm
 </li>
 <li>  
 <h2>GY-PCM5102</h2>
-<h3>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:</h3>
+<p>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:<p>
 <p>Features:</p>
 <ul>
 <li>1. The DAC module provides a super affordable high-quality DAC for the Raspberry Pi.</li>
@@ -81,7 +81,7 @@ Applications Require 2VRMS audio output.
  </li>
  <li>
 <h2> 6N137</h2>
-<h3>Optocoupler, 1 channel, logic, THT</h3>
+<p>Optocoupler, 1 channel, logic, THT</p>
 <p><a href=" https://www.hestore.hu/prod_10000382.html">https://www.hestore.hu/prod_10000382.html</a></p>
 <p><a href=" https://www.hestore.hu/prod_getfile.php?id=4389">https://www.hestore.hu/prod_getfile.php?id=4389</a></p>
 </li>
