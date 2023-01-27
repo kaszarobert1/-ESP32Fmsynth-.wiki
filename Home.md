@@ -94,7 +94,9 @@ Applications Require 2VRMS audio output.
 <li>
 <h2>1N4148</h1> Diode, switching, 75V, 0.2A, single diode, DO35 X2 </h2>
 <a href="https://www.hestore.hu/prod_10023064.html">https://www.hestore.hu/prod_10023064.html</a></p></li>
-<li><h1>RC-40-10/FF Cable</h1><p>Ribbon cable with connector, 10cm, 40p, female-female</p>
+<li>
+<h2>RC-40-10/FF Cable</h2>
+<p>Ribbon cable with connector, 10cm, 40p, female-female</p>
 <p><a href="https://www.hestore.hu/prod_10036627.html">https://www.hestore.hu/prod_10036627.html</a></p>
 </li>
 <li>
