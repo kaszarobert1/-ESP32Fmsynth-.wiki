@@ -59,7 +59,7 @@ Dimensions: 49.5 x 26 mm
 </li>
 <li>  
 <h2>GY-PCM5102</h2>
-<p>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:<p>
+<h4>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:<h4>
 <p>Features:</p>
 <ul>
 <li>1. The DAC module provides a super affordable high-quality DAC for the Raspberry Pi.</li>
