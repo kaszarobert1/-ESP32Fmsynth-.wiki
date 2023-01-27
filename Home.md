@@ -1,4 +1,3 @@
-<h3>Welcome to the -ESP32Fmsynth- wiki!</h3>
 <h1>Polyphonic Fm synthesizer with ESP32</h1>
 <img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="565px"/>
 <h2>Abilities:</h2>
