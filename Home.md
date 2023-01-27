@@ -89,7 +89,7 @@ Applications Require 2VRMS audio output.
 <h2>220 R</h1> 5% Resistor carbon film 0.25W X 2 </h2>
 <a href="https://www.hestore.hu/prod_10036627.html">https://www.hestore.hu/prod_10036627.html</a></p></li>
 <li>
-<h3>10K R</h1> 5% Resistor carbon film 0.25W X 2 </h3>
+<h2>10K R</h1> 5% Resistor carbon film 0.25W X 2 </h2>
 <a href="https://www.hestore.hu/prod_10025878.html">https://www.hestore.hu/prod_10025878.html</a></p></li>
 <li>
 <h2>1N4148</h1> Diode, switching, 75V, 0.2A, single diode, DO35 X2 </h2>
