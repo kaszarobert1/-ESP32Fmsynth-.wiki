@@ -46,7 +46,7 @@
 <ul>
 <li>
 <h2>NodeMCU-ESP-32S</h2>
-<h3>NodeMCU ESP-32S dual core WIFI module, microUSB:</h3>
+<h4>NodeMCU ESP-32S dual core WIFI module, microUSB:</h4>
 <p>NodeMCU-ESP-32S / NodeMCU ESP-32S dual core WIFI module, microUSB
 ESP-WROOM-32 module with Espressif ESP32 dual core processor with 802.11 b/g/n WiFi and Bluetooth 4.0 LE
 2x19 pin GPIOs, Analog inputs (ADC), UART, I2C, VP/VN
