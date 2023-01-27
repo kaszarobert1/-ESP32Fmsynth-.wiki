@@ -46,7 +46,7 @@
 <ul>
 <li>
 <h2>NodeMCU-ESP-32S</h2>
-<h4>NodeMCU ESP-32S dual core WIFI module, microUSB:</h4>
+<p><b>NodeMCU ESP-32S dual core WIFI module, microUSB:</b></p>
 <p>NodeMCU-ESP-32S / NodeMCU ESP-32S dual core WIFI module, microUSB
 ESP-WROOM-32 module with Espressif ESP32 dual core processor with 802.11 b/g/n WiFi and Bluetooth 4.0 LE
 2x19 pin GPIOs, Analog inputs (ADC), UART, I2C, VP/VN
@@ -59,7 +59,7 @@ Dimensions: 49.5 x 26 mm
 </li>
 <li>  
 <h2>GY-PCM5102</h2>
-<h4>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:<h4>
+<p><b>PCM5102A based DAC audio decoder module with I2S interface for Raspberry Pi:</b></p>
 <p>Features:</p>
 <ul>
 <li>1. The DAC module provides a super affordable high-quality DAC for the Raspberry Pi.</li>
