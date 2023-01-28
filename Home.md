@@ -25,11 +25,12 @@
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="780px" /></a>
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample1.mp3">Sound Sample 1</a></p>
-<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample2.mp3">Sound Sample 2</a></p>
+<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample7.mp3">Sound Sample 2</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample3.mp3">Sound Sample 3</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample4.mp3">Sound Sample 4</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample5.mp3">Sound Sample 5</a></p>
 <p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample6.mp3">Sound Sample 6</a></p>
+<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample2.mp3">Sound Sample 7</a></p>
 
 <h1>Pictures</h1>
 
