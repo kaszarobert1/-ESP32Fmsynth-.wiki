@@ -117,3 +117,4 @@ Applications Require 2VRMS audio output.
 <p>
 <a href="https://github.com/kaszarobert1/arduinoduemidisynthpcsoftware"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/pcsoftware.png" width="565px"/></a>
 </p>
+<h2>Special thanks to Jani János</h2>
