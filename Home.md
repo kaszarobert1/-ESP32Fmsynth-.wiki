@@ -17,7 +17,7 @@
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display</li>
 <li>PC Editor Software</li>
-<li>Sound Memory: 3 user preset, 7 in code</li>
+<li>Sound Memory: 12 user preset, and 8 in code</li>
 <li>(Bugs)</li>
 <li>(If we are bored, we can listen to internet radio on it.)</li>
 </ul>
