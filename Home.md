@@ -41,7 +41,7 @@
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg" width="250px" height="160px"/></a>
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg" width="250px" height="160px"/></a>
 <h1>Video</h1>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Lr4I2iQ6hXQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<p><a href="https://www.youtube.com/watch?v=Lr4I2iQ6hXQ">https://www.youtube.com/watch?v=Lr4I2iQ6hXQ</a>
 <h1>Hardware component:</h1>
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/component2.png" width="565px" /></a>
 <ul>
