@@ -4,8 +4,9 @@
 <ul>
 <li>6 operators</li>
 <li>16 waveform: sinus, square,triangle, saw tooth...</li>
-<li>Each operator has its own envelope. Their parameters are AR, AL, D1L, D1R, D2L, D2R, RL, RR as usual from Yamaha DX instruments.</li>
-<li>Pich envelope</li>
+<li>Each operator has its own envelope. Their parameters are AR, AL, D1L, D1R, D2L, D2R, RL, RR as usual from Yamaha DX instruments.<mode
+<li>Each wavwforn half qcarted eigth  <li>
+<li>Pich envelope or detune mode</li>
 <li>The sampling frequency is 48000Hz.</li>
 <li>Signal on 16 bits or more</li>
 <li>The device is polyphonic up to 6 tones</li>
