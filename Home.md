@@ -36,11 +36,11 @@
 
 <h1>Pictures</h1>
 
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer0.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer0.jpg" width="270px" height="160px" /></a>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="270px" height="160px"/></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer0.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer0.jpg" width="280px" height="160px" /></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer1.jpg" width="280px" height="160px"/></a>
 
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg" width="270px" height="160px"/></a>
-<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg" width="270px" height="160px"/></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer3.jpg" width="280px" height="160px"/></a>
+<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer5.jpg" width="280px" height="160px"/></a>
 <h1>Video</h1>
 <p><a href="https://www.youtube.com/watch?v=Lr4I2iQ6hXQ">https://www.youtube.com/watch?v=Lr4I2iQ6hXQ</a>
 <h1>Hardware component:</h1>
